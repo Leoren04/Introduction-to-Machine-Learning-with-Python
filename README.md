@@ -108,7 +108,7 @@ Using Conda ensures that binary dependencies (like those needed for `numpy` and 
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/farrelrassya/IntroductionMachineLearningwithpython.git](https://github.com/farrelrassya/IntroductionMachineLearningwithpython.git)
+    git clone [https://github.com/Leoren04/Introduction-to-Machine-Learning-with-Python.git](https://github.com/Leoren04/Introduction-to-Machine-Learning-with-Python.git)
     cd IntroductionMachineLearningwithpython
     ```
 
